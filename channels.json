@@ -42,6 +42,36 @@
    "name": "Man Flow Yoga",
    "g": "m",
    "cat": "yoga"
+  },
+  {
+   "id": "UCbCnYxIjC4ScoD4agvVUkkw",
+   "name": "Stick Figure Bootcamp",
+   "g": "f",
+   "cat": "strength"
+  },
+  {
+   "id": "UCMj7NdZ4rPIigr-8EhBpgzw",
+   "name": "LitForm",
+   "g": "f",
+   "cat": "strength"
+  },
+  {
+   "id": "UCGk5LGakzD4dlWFNy70kSIw",
+   "name": "Yellow Dude",
+   "g": "m",
+   "cat": "strength"
+  },
+  {
+   "id": "UCbEZxhqEhmj2vDBH0GQ1mEA",
+   "name": "RenderFit",
+   "g": "m",
+   "cat": "strength"
+  },
+  {
+   "id": "UC7McDva9Q4aGQ4CCziymRtQ",
+   "name": "Muscle Built",
+   "g": "m",
+   "cat": "strength"
   }
  ],
  "block": [
