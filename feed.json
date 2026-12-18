@@ -1,8 +1,16 @@
 {
 "v": 1,
-"updated": "2026-12-17T09:57Z",
-"count": 55,
+"updated": "2026-12-18T09:43Z",
+"count": 56,
 "items": [
+{
+"id": "h9lX3nl1JpE",
+"t": "15 Min Full Body Dumbbell Workout with Bench | 4K · No Talking",
+"ch": "LitForm",
+"g": "f",
+"cat": "strength",
+"d": "2026-12-17"
+},
 {
 "id": "ZzPb3nKf9KU",
 "t": "10 Min Dumbbell Workout for Defined Arms & Shoulders | No Bench (4K 3D)",
@@ -122,6 +130,14 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "a-t9Id657D0",
+"t": "Christmas Walking Workout For Weight Loss | 15 Min Christmas Dance Walk At Home",
+"ch": "Get Fit With Rick",
+"g": "m",
+"cat": "walk",
+"d": "2026-12-17"
 },
 {
 "id": "dGozX-CKs9Q",
@@ -434,14 +450,6 @@
 "g": "m",
 "cat": "yoga",
 "d": "2026-11-05"
-},
-{
-"id": "ACjXDNTPTFw",
-"t": "Let's Get That Back Moving! | 10-Min Back Stretches",
-"ch": "Sean Vigue Fitness",
-"g": "m",
-"cat": "yoga",
-"d": "2026-11-03"
 }
 ]
 }
