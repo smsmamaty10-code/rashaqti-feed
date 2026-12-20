@@ -1,6 +1,6 @@
 {
 "v": 1,
-"updated": "2026-12-19T09:19Z",
+"updated": "2026-12-20T09:28Z",
 "count": 56,
 "items": [
 {
@@ -130,6 +130,22 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "3cgtkdBks1g",
+"t": "8 Min Morning Yoga Stretch | Full Body Wake Up",
+"ch": "Yoga With Tim",
+"g": "m",
+"cat": "yoga",
+"d": "2026-12-20"
+},
+{
+"id": "03q6xd1aeIo",
+"t": "Start Your Morning with This 8-Minute Abs Workout | No Equipment",
+"ch": "RenderFit",
+"g": "m",
+"cat": "strength",
+"d": "2026-12-19"
 },
 {
 "id": "a-t9Id657D0",
@@ -434,22 +450,6 @@
 "g": "m",
 "cat": "yoga",
 "d": "2026-11-06"
-},
-{
-"id": "FRZwPnhORUo",
-"t": "8 Exercises to Start Your Morning | Full Body Workout at Home",
-"ch": "RenderFit",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-06"
-},
-{
-"id": "NlOSNJNrYjM",
-"t": "Build a Strong Core! | 10-Min Pilates Abs Workout",
-"ch": "Sean Vigue Fitness",
-"g": "m",
-"cat": "yoga",
-"d": "2026-11-05"
 }
 ]
 }
