@@ -1,6 +1,6 @@
 {
 "v": 1,
-"updated": "2026-12-26T10:09Z",
+"updated": "2026-12-27T10:24Z",
 "count": 56,
 "items": [
 {
@@ -130,6 +130,30 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "e7XkoNduM04",
+"t": "The laziest way to get abs",
+"ch": "Yellow Dude",
+"g": "m",
+"cat": "strength",
+"d": "2026-12-26"
+},
+{
+"id": "5wboWhMPMNY",
+"t": "7 Standing Exercises That Train Your Whole Body | 15 Min, No Jumping",
+"ch": "RenderFit",
+"g": "m",
+"cat": "strength",
+"d": "2026-12-26"
+},
+{
+"id": "tYCJDUeo4Qw",
+"t": "Burn 300 Calories at Home | No Treadmills, No Cardio",
+"ch": "Muscle Built",
+"g": "m",
+"cat": "zumba",
+"d": "2026-12-26"
 },
 {
 "id": "1jx5tGY6vtU",
@@ -426,30 +450,6 @@
 "g": "m",
 "cat": "strength",
 "d": "2026-11-12"
-},
-{
-"id": "Lj9sXMNSOhk",
-"t": "Deep Core Exercises Most People Skip",
-"ch": "Muscle Built",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-12"
-},
-{
-"id": "78pyLdYzr_Q",
-"t": "Jamie Miller Babydoll Walking Workout │ 4 Min Feel Good Walk At Home",
-"ch": "Get Fit With Rick",
-"g": "m",
-"cat": "walk",
-"d": "2026-11-11"
-},
-{
-"id": "cObfycFZ9OE",
-"t": "Burn Stomach Fat While Standing | 10 Minute Workout",
-"ch": "Muscle Built",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-10"
 }
 ]
 }
