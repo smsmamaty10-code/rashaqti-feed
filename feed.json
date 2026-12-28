@@ -1,6 +1,6 @@
 {
 "v": 1,
-"updated": "2026-12-27T10:24Z",
+"updated": "2026-12-28T11:40Z",
 "count": 56,
 "items": [
 {
@@ -130,6 +130,14 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "njvKpOgW2Ew",
+"t": "8-Minute Yoga to Melt Away Stress & Anxiety",
+"ch": "Sean Vigue Fitness",
+"g": "m",
+"cat": "yoga",
+"d": "2026-12-28"
 },
 {
 "id": "e7XkoNduM04",
@@ -442,14 +450,6 @@
 "g": "m",
 "cat": "strength",
 "d": "2026-11-13"
-},
-{
-"id": "0RQ1uGgmJUI",
-"t": "Just squat and stop overthinking",
-"ch": "Yellow Dude",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-12"
 }
 ]
 }
