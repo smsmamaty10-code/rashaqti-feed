@@ -1,6 +1,6 @@
 {
 "v": 1,
-"updated": "2026-12-29T11:10Z",
+"updated": "2026-12-30T10:51Z",
 "count": 56,
 "items": [
 {
@@ -130,6 +130,14 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "MSzxsznEnrc",
+"t": "Haven’t Exercised in Years? Start Here! (10 Minutes)",
+"ch": "Sean Vigue Fitness",
+"g": "m",
+"cat": "strength",
+"d": "2026-12-30"
 },
 {
 "id": "njvKpOgW2Ew",
@@ -442,14 +450,6 @@
 "g": "m",
 "cat": "strength",
 "d": "2026-11-14"
-},
-{
-"id": "PGySbi9vMI0",
-"t": "Lower Abs Workout in 7 Minutes | Only 4 Exercises, No Equipment",
-"ch": "RenderFit",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-13"
 }
 ]
 }
