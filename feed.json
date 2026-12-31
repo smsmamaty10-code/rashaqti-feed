@@ -1,6 +1,6 @@
 {
 "v": 1,
-"updated": "2026-12-30T10:51Z",
+"updated": "2026-12-31T11:06Z",
 "count": 56,
 "items": [
 {
@@ -137,6 +137,14 @@
 "ch": "Sean Vigue Fitness",
 "g": "m",
 "cat": "strength",
+"d": "2026-12-30"
+},
+{
+"id": "l6dj0LVBt7o",
+"t": "Chart Hits 2026 | 40 Minute Walking Workout | 5000 Steps At Home",
+"ch": "Get Fit With Rick",
+"g": "m",
+"cat": "walk",
 "d": "2026-12-30"
 },
 {
@@ -442,14 +450,6 @@
 "g": "m",
 "cat": "strength",
 "d": "2026-11-15"
-},
-{
-"id": "3TGVqK9I2xc",
-"t": "20 Minute Core Workout | Guided 3D Animation",
-"ch": "Muscle Built",
-"g": "m",
-"cat": "strength",
-"d": "2026-11-14"
 }
 ]
 }
