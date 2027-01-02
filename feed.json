@@ -1,8 +1,16 @@
 {
 "v": 1,
-"updated": "2027-01-01T11:13Z",
-"count": 56,
+"updated": "2027-01-02T10:29Z",
+"count": 57,
 "items": [
+{
+"id": "haPKrpvUMas",
+"t": "Perfect | Non-Stop Workout & Gym Nasheed, Vocals Only | 144 BPM, 32 Count",
+"ch": "Coach Hebah Salem",
+"g": "f",
+"cat": "zumba",
+"d": "2027-01-02"
+},
 {
 "id": "h9lX3nl1JpE",
 "t": "15 Min Full Body Dumbbell Workout with Bench | 4K · No Talking",
@@ -130,6 +138,14 @@
 "g": "f",
 "cat": "strength",
 "d": "2025-01-09"
+},
+{
+"id": "Y-g84t9QYDg",
+"t": "20 Min Morning Yoga | Strength & Flexibility",
+"ch": "Yoga With Tim",
+"g": "m",
+"cat": "yoga",
+"d": "2027-01-01"
 },
 {
 "id": "E6UED0UcFjc",
@@ -442,14 +458,6 @@
 "g": "m",
 "cat": "yoga",
 "d": "2026-11-16"
-},
-{
-"id": "IoGD8wBke_M",
-"t": "40 Min Full Body Yoga Flow | Build Strength & Improve Flexibility",
-"ch": "Yoga With Tim",
-"g": "m",
-"cat": "yoga",
-"d": "2026-11-15"
 }
 ]
 }
